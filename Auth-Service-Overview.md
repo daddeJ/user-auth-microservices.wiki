@@ -7,22 +7,22 @@ Manages authentication logic including login, password hashing, token generation
 `user-auth-microservices/auth-service`
 
 **Architecture Pattern:**
--Domain-Driven Design (DDD)
--Onion Architecture
--Clean Architecture principles
+- Domain-Driven Design (DDD)
+- Onion Architecture
+- Clean Architecture principles
 
 ---
 
 # 🧱 Core DDD Components
--**Entity:** `LoginSession.cs`
+- **Entity:** `LoginSession.cs`
     Represents the user's login session metadata/
--**Value Objects**
+- **Value Objects**
     Could include `HashedPassword`, `JwtToken`, etc
--**Use Cases (Application Layer):**
+- **Use Cases (Application Layer):**
     -`LoginUserHandler.cs`
     -`ValidateTokenHandler.cs`
     -`GenerateTokenHandler.cs`
--**DTOs**
+- **DTOs**
     Used in the API for request/response models.
 
 ---
@@ -39,15 +39,15 @@ This service **authenticates** users registered in the `user-service`.
 ---
 
 # 🔍 Testing Strategy
--**Unit Tests:** Token logic, uses case flows
--**Integration Tests:** Token validation with mocked user data
--Uses Arrange-Act-Assert(AAA) methodology
+- **Unit Tests:** Token logic, uses case flows
+- **Integration Tests:** Token validation with mocked user data
+- Uses Arrange-Act-Assert(AAA) methodology
 
 ---
 
 # 🛠️ Tools & Technologies
--**.NET 8 / ASP.NET Core Web API**
--**JWT** for token management
--**Entity Framework Core**
--**xUnit** for testing
--**Docker**
+- **.NET 8 / ASP.NET Core Web API**
+- **JWT** for token management
+- **Entity Framework Core**
+- **xUnit** for testing
+- **Docker**
