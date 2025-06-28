@@ -54,7 +54,7 @@ user-auth-microservices/
 │   ├── architecture-diagram.png
 │   ├── sequence-diagram.png
 │   └── user-service-contract.md
-
+```
 ---
 
 ## 🧱 Core DDD Components
