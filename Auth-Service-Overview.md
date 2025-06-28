@@ -1,4 +1,4 @@
-#🔐 Auth Service Overview
+# 🔐 Auth Service Overview
 
 **Purpose:**
 Manages authentication logic including login, password hashing, token generation, and validation for the system.
@@ -13,7 +13,7 @@ Manages authentication logic including login, password hashing, token generation
 
 ---
 
-#🧱 Core DDD Components
+# 🧱 Core DDD Components
 -**Entity:** `LoginSession.cs`
     Represents the user's login session metadata/
 -**Value Objects**
@@ -27,7 +27,7 @@ Manages authentication logic including login, password hashing, token generation
 
 ---
 
-#🔄 User Service Relationship
+# 🔄 User Service Relationship
 This service **authenticates** users registered in the `user-service`.
 
 | Concern                   | Handled by     |
@@ -38,14 +38,14 @@ This service **authenticates** users registered in the `user-service`.
 
 ---
 
-#🔍 Testing Strategy
+# 🔍 Testing Strategy
 -**Unit Tests:** Token logic, uses case flows
 -**Integration Tests:** Token validation with mocked user data
 -Uses Arrange-Act-Assert(AAA) methodology
 
 ---
 
-#🛠️ Tools & Technologies
+# 🛠️ Tools & Technologies
 -**.NET 8 / ASP.NET Core Web API**
 -**JWT** for token management
 -**Entity Framework Core**
